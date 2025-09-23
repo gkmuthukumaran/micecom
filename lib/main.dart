@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'screens/login_screen.dart';
-
 /// If you ran `flutterfire configure`, uncomment below and the initialize call.
 import 'firebase_options.dart';
 
@@ -22,7 +21,11 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       title: 'KTTech Store',
       theme: ThemeData(useMaterial3: true),
-      home: const AuthGate(),
+      initialRoute: '/',
+      routes: {
+        '/': (context) => const AuthGate(),
+        '/home': (context) => const HomeScreen(),
+      },
     );
   }
 }

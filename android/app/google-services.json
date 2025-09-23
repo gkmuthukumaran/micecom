@@ -7,55 +7,17 @@
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:833059317625:android:8514deb2aa2a2a3c2631a8",
-        "android_client_info": {
-          "package_name": "com.example.cstore"
-        }
-      },
-      "oauth_client": [],
-      "api_key": [
-        {
-          "current_key": "AIzaSyATyBr-wL9skzvaYCsu-9Ns4dmEl9Ds7Kk"
-        }
-      ],
-      "services": {
-        "appinvite_service": {
-          "other_platform_oauth_client": []
-        }
-      }
-    },
-    {
-      "client_info": {
-        "mobilesdk_app_id": "1:833059317625:android:553544cba87f26082631a8",
+        "mobilesdk_app_id": "...", 
         "android_client_info": {
           "package_name": "com.example.kttech"
         }
       },
-      "oauth_client": [],
       "api_key": [
         {
           "current_key": "AIzaSyATyBr-wL9skzvaYCsu-9Ns4dmEl9Ds7Kk"
         }
       ],
-      "services": {
-        "appinvite_service": {
-          "other_platform_oauth_client": []
-        }
-      }
-    },
-    {
-      "client_info": {
-        "mobilesdk_app_id": "1:833059317625:android:fe3f8701bd086aec2631a8",
-        "android_client_info": {
-          "package_name": "com.kttech.store"
-        }
-      },
       "oauth_client": [],
-      "api_key": [
-        {
-          "current_key": "AIzaSyATyBr-wL9skzvaYCsu-9Ns4dmEl9Ds7Kk"
-        }
-      ],
       "services": {
         "appinvite_service": {
           "other_platform_oauth_client": []
